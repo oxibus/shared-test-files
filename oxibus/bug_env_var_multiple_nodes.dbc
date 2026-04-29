@@ -1,0 +1,10 @@
+VERSION ""
+
+NS_ :
+    EV_
+
+BS_:
+
+BU_: Node0 Node1 Node2 Vector__XXX
+
+EV_ EnvVarWithMultipleNodes: 0 [0|1] "" 0 1 DUMMY_NODE_VECTOR3 Node0,Node1,Node2;
