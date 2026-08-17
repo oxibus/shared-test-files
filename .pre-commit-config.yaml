@@ -29,6 +29,6 @@ repos:
       - id: remove-tabs
 
   - repo: https://github.com/editorconfig-checker/editorconfig-checker.python
-    rev: 3.6.0
+    rev: 3.11.1
     hooks:
       - id: editorconfig-checker
